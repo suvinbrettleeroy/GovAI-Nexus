@@ -1,5 +1,4 @@
-# 🏛️ GovAI Nexus
-
+# GovAI Nexus
 ### AI-Powered Digital Governance Platform
 
 <p align="center">
@@ -7,183 +6,237 @@
 </p>
 
 <p align="center">
-  An independent academic and portfolio project exploring AI-assisted digital governance for Tamil Nadu.
+  <a href="https://govai-nexus-seven.vercel.app/"><strong>🌐 Live Demo</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/suvinbrettleeroy/GovAI-Nexus"><strong>📦 GitHub Repository</strong></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Academic%20%26%20Portfolio-635BDB?style=for-the-badge" alt="Academic Project"/>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/React%20Native-Mobile-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-</p>
-
-<p align="center">
-  <a href="#-overview">Overview</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-technology-stack">Technology</a> •
-  <a href="#-architecture">Architecture</a> •
-  <a href="#-installation--setup">Installation</a> •
-  <a href="#-deployment">Deployment</a>
+  <img src="https://img.shields.io/badge/Project-GovAI%20Nexus-635BDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-GovTech-14B8A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Generative%20AI-635BDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Development-172746?style=for-the-badge" />
 </p>
 
 ---
 
-> [!IMPORTANT]
-> **Project Disclaimer**
->
-> GovAI Nexus is an independent academic and portfolio simulation project. It is not affiliated with, endorsed by, or operated by the Government of Tamil Nadu or any government agency. Do not use this application to store real citizen information or sensitive government data.
+## 🌐 Live Deployment
+
+| Resource | Link |
+|---|---|
+| **Live Website** | https://govai-nexus-seven.vercel.app/ |
+| GitHub Repository | https://github.com/suvinbrettleeroy/GovAI-Nexus |
+| Frontend | Vercel |
+| Backend | FastAPI |
+| Frontend Development Port | `4000` |
+| Backend Development Port | `8080` |
+
+> **Note:** GovAI Nexus is an independent academic and portfolio project. It is not an official or authorized Government of Tamil Nadu platform.
 
 ---
 
-## 📌 Overview
+## 📌 Project Overview
 
-**GovAI Nexus** is a full-stack digital governance platform designed to explore how artificial intelligence, automation, and modern software engineering can support government service delivery and administrative workflows.
+**GovAI Nexus** is an AI-powered digital governance platform designed to bring government services, citizen interactions, administrative workflows, and intelligent analytics into a unified digital ecosystem.
 
-The platform brings citizen-facing services, employee operations, officer-level monitoring, administrative management, AI-assisted capabilities, and mobile access into one integrated ecosystem.
+The platform aims to simplify access to government services, improve administrative efficiency, provide transparent application tracking, and support data-driven decision-making through Artificial Intelligence.
 
-It demonstrates a centralized approach to:
+It connects citizens, government employees, department officers, and administrators through dedicated portals supported by a centralized backend and AI services.
 
-- Digital government service access.
-- Citizen applications and grievance management.
-- Document submission and verification workflows.
-- Government employee task management.
-- Department and administrative oversight.
-- AI-assisted information retrieval.
-- Analytics and operational insights.
-- Mobile-based citizen services.
+### 🎯 Core Objectives
 
-The system consists of a React web application, a React Native mobile application, and a Python FastAPI backend.
+- Digitize and simplify citizen-government interactions.
+- Provide centralized access to government schemes and services.
+- Improve application processing and document verification workflows.
+- Enable transparent application and grievance tracking.
+- Support administrative monitoring and departmental analytics.
+- Integrate AI-powered assistance and document intelligence.
+- Provide a responsive, mobile-friendly citizen experience.
+- Support Tamil and English interfaces.
 
-## ✨ Platform Features
+---
 
-### 🌐 1. Public Government Portal
+## ✨ Key Platform Modules
 
-A centralized public-facing interface for accessing government-related information and services.
+### 1. Public Government Website
 
-- Government services and schemes.
-- Public announcements.
-- Department information.
-- Public information and resources.
+A public-facing portal that provides information and access to government services.
 
-### 👤 2. Citizen Portal
+- Government homepage and platform information.
+- Departments and government services.
+- Government schemes and announcements.
+- Public documents and transparency information.
+- Application tracking.
+- Grievance information.
+- AI-powered government assistant.
+- Contact and help information.
 
-A unified interface for citizens to interact with available services.
+### 2. Citizen Portal
 
-- Browse government services and schemes.
-- Submit service applications.
-- Track application progress.
-- Manage submitted documents.
-- File grievances and feedback.
-- Access AI-assisted information.
+A centralized portal for citizens to discover and access government services.
 
-### 💼 3. Employee Portal
+- Citizen dashboard.
+- Government schemes discovery.
+- Government services directory.
+- Certificates, licences, and permits.
+- Document directory.
+- Online application workflows.
+- Application status tracking.
+- Personal document management.
+- Renewal reminders.
+- Grievance and feedback management.
+- Notifications and profile settings.
+- GovAI Assistant.
 
-A workflow-oriented workspace for government employees.
+### 3. Employee Portal
 
-- View assigned applications.
-- Review submitted documents.
-- Process application workflows.
-- Manage assigned tasks.
-- Record application notes.
-- Track task progress.
+A dedicated workspace for government employees to process assigned tasks.
 
-### 🏢 4. Officer Portal
+- Employee dashboard.
+- Assigned applications.
+- Document verification.
+- Application processing.
+- Grievance handling.
+- Task management and Kanban workflow.
+- Citizen communication.
+- Notifications.
+- Reports and profile management.
 
-An administrative monitoring interface for officers and department-level operations.
+### 4. Officer / HOD Portal
 
-- Review applications and grievances.
-- Monitor employee workloads.
-- View departmental analytics.
-- Track administrative workflows.
+A departmental monitoring and administrative workspace.
 
-### ⚙️ 5. Administration Portals
+- Department dashboard.
+- Application monitoring.
+- Employee workload monitoring.
+- Grievance oversight.
+- Workflow management.
+- SLA monitoring.
+- Predictive intelligence.
+- Fraud and anomaly investigation.
+- Departmental reports.
 
-Administrative capabilities for platform management and oversight.
+### 5. Super Admin Portal
 
-- User management.
+A centralized administrative control centre.
+
+- User and role management.
+- Role-based access control.
 - Department management.
-- Platform administration.
-- Audit information.
-- Administrative monitoring.
+- Government service and scheme management.
+- Document management.
+- Licence and workflow configuration.
+- Notification templates.
+- AI configuration.
+- Integration settings.
+- Audit logs.
+- System health monitoring.
+- Security and backup configuration.
+- Administrative reports.
 
-### 🧠 6. AI & Analytics Centre
+### 6. AI & Analytics Centre
 
-An AI-assisted environment for information retrieval and operational insights.
+An intelligent analytics and AI workspace.
 
-- Gemini-powered AI assistance.
+- AI dashboard.
+- Knowledge Centre.
+- Government AI Assistant.
 - Retrieval-Augmented Generation (RAG).
-- OCR-related document workflows.
-- Sentiment summaries.
-- Heuristic predictions.
-- Analytics and information exploration.
+- Predictive intelligence.
+- Fraud intelligence.
+- Public transparency analytics.
+- Citizen sentiment analysis.
+- Infrastructure monitoring.
+- AI governance.
+- Analytical reports.
 
-### 📱 7. Mobile Application
+**Implementation note:** Some predictive and fraud-related capabilities use rule-based or heuristic logic. They should not be interpreted as independently validated production ML models.
 
-A cross-platform mobile application developed using React Native and Expo.
+### 7. Mobile Application
 
-- Citizen service access.
-- Document workflows.
-- Offline-related capabilities.
-- Mobile application integration with the backend.
+A cross-platform citizen application built using React Native and Expo.
 
-> [!NOTE]
-> Some capabilities are prototypes or heuristic implementations rather than production-grade services. Refer to the source code and tests to understand their actual implementation status.
+Planned and implemented application areas include:
+
+- Citizen authentication.
+- Citizen dashboard.
+- Government services and schemes.
+- Application tracking.
+- Grievance management.
+- AI assistant.
+- Notifications.
+- Profile management.
+- Offline access to selected public information.
 
 ---
 
-## 🏗️ Architecture
+## 🧠 AI & Intelligent Capabilities
 
-GovAI Nexus follows a modular full-stack architecture connecting web and mobile clients to a centralized backend.
+| Capability | Purpose |
+|---|---|
+| Government AI Assistant | Help users navigate government information and services |
+| RAG | Retrieve relevant information from an indexed knowledge base |
+| Document Intelligence | Support document processing and OCR workflows |
+| Predictive Intelligence | Support analysis of application delays and administrative workload |
+| Fraud Intelligence | Identify suspicious patterns using configured rules and checks |
+| Sentiment Analysis | Analyze citizen feedback and sentiment |
+| Analytics | Present operational and administrative insights |
+
+### AI Technology
+
+- Google Gemini integration.
+- Retrieval-Augmented Generation (RAG).
+- BAAI BGE-M3 embeddings.
+- Vector search using pgvector where configured.
+- Document processing and OCR.
+- Python-based AI and analytics services.
+
+> AI output should be treated as decision-support information. It does not replace authorized government officials or official verification.
+
+---
+
+## 🏗️ System Architecture
+
+GovAI Nexus follows a modular full-stack architecture with a React frontend, Python FastAPI backend, database layer, AI services, and a cross-platform mobile application.
 
 ```mermaid
 flowchart TB
-    A["GovAI Nexus Platform"]
+    A[Citizens] --> B[Public Website]
+    A --> C[Citizen Portal]
+    D[Government Employees] --> E[Employee Portal]
+    F[Department Officers] --> G[Officer / HOD Portal]
+    H[Administrators] --> I[Super Admin Portal]
 
-    A --> B["Web Application"]
-    A --> C["Mobile Application"]
+    B --> J[React Frontend]
+    C --> J
+    E --> J
+    G --> J
+    I --> J
 
-    B --> D["Public Portal"]
-    B --> E["Citizen Portal"]
-    B --> F["Employee Portal"]
-    B --> G["Officer Portal"]
-    B --> H["Administration"]
-    B --> I["AI & Analytics"]
+    K[Mobile Application] --> L[FastAPI Backend]
+    J --> L
 
-    C --> J["React Native / Expo"]
+    L --> M[Authentication and RBAC]
+    L --> N[Government Services]
+    L --> O[Application Workflows]
+    L --> P[Grievance Management]
+    L --> Q[AI and Analytics Services]
 
-    D --> K["FastAPI Backend"]
-    E --> K
-    F --> K
-    G --> K
-    H --> K
-    I --> K
-    J --> K
-
-    K --> L["Application Services"]
-    K --> M["AI & Retrieval Modules"]
-    K --> N["Database Layer"]
-
-    L --> N
-    M --> N
+    N --> R[(Database)]
+    O --> R
+    P --> R
+    Q --> S[RAG and Knowledge Base]
+    Q --> T[AI / ML Processing]
 ```
 
-### System Components
+### Architectural Approach
 
-| Component | Technology |
-|---|---|
-| Web application | React, TypeScript, Vite |
-| Mobile application | React Native, Expo |
-| Backend API | Python, FastAPI |
-| ORM | SQLAlchemy |
-| Database migrations | Alembic |
-| Local database | SQLite |
-| Deployment database | PostgreSQL |
-| AI integration | Gemini |
-| Retrieval | RAG modules |
-| OCR | OCR-related modules |
-| Deployment | Docker Compose, Nginx |
-| CI | GitHub Actions |
+- Modular monolithic backend.
+- Centralized API layer.
+- Role-based access control.
+- Shared backend for web and mobile clients.
+- Separate AI and analytics services.
+- Database-driven service and workflow management.
 
 ---
 
@@ -191,417 +244,327 @@ flowchart TB
 
 ### Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/>
-</p>
+| Technology | Usage |
+|---|---|
+| React 19 | Frontend application |
+| Vite | Development and build tooling |
+| TypeScript | Type-safe development |
+| Tailwind CSS v4 | Styling |
+| shadcn/ui | UI components |
+| Radix UI | Accessible primitives |
+| Lucide React | Icons |
+| Motion / Framer Motion | Animations |
+| TanStack Query | Server-state management |
+| Zustand | Client-state management |
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
+### Backend
 
-### Backend & Database
+| Technology | Usage |
+|---|---|
+| Python 3.12 | Backend development |
+| FastAPI | REST API framework |
+| SQLAlchemy 2.0 | Database ORM |
+| Pydantic v2 | Data validation |
+| Alembic | Database migrations |
+| Uvicorn | ASGI server |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white"/>
-</p>
+### Database and Storage
 
-- Python 3.12
-- FastAPI
-- SQLAlchemy
-- Alembic
-- SQLite
-- PostgreSQL
+- SQLite for development.
+- PostgreSQL for production-oriented deployment.
+- pgvector for vector search where configured.
+- Redis for caching and supporting background workflows.
 
-### Artificial Intelligence
+### AI / ML / Document Processing
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-AI%20Retrieval-635BDB?style=flat"/>
-</p>
-
-- Gemini integration
-- Retrieval-Augmented Generation
-- OCR-related workflows
-- Analytics and heuristic prediction modules
+- Google Gemini.
+- BAAI BGE-M3 embeddings.
+- RAG architecture.
+- Scikit-learn.
+- XGBoost dependency.
+- PaddleOCR.
+- Tesseract OCR.
+- PyMuPDF.
+- OpenCV.
+- Indic NLP Library.
+- Whisper and gTTS dependencies.
 
 ### Mobile Development
 
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white"/>
-</p>
+- React Native.
+- Expo.
+- Expo Router.
+- Zustand.
+- TanStack Query.
+- Expo SecureStore.
+- Expo Notifications.
+- Camera and document-picker integrations.
 
-- React Native
-- Expo
+### DevOps and Deployment
 
-### DevOps & Deployment
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
-</p>
-
-- Docker Compose
-- Nginx
-- GitHub Actions
+- Docker.
+- Docker Compose.
+- Redis.
+- Celery.
+- GitHub Actions.
+- Vercel frontend deployment.
+- Render deployment configuration for backend hosting.
 
 ---
 
-## 📂 Repository Structure
+## 📂 Project Structure
+
+The repository is organized around frontend, backend, mobile, and deployment components.
 
 ```text
 GovAI-Nexus/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── features/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   ├── stores/
+│   │   └── ...
+│   ├── public/
+│   └── package.json
 │
 ├── backend/
 │   ├── app/
 │   │   ├── api/
 │   │   ├── models/
 │   │   ├── schemas/
-│   │   └── services/
-│   │
-│   ├── ai_engine/
+│   │   ├── services/
+│   │   ├── core/
+│   │   └── ...
 │   ├── alembic/
-│   ├── tests/
 │   └── requirements.txt
 │
-├── src/
-│   └── React web application
-│
 ├── mobile/
-│   └── Expo / React Native application
+│   ├── app/
+│   ├── components/
+│   ├── services/
+│   └── package.json
 │
-├── nginx/
-│   └── Reverse-proxy configuration
-│
-├── docs/
-│   └── Project and deployment documentation
-│
-├── Dockerfile.backend
-├── Dockerfile.frontend
 ├── docker-compose.yml
-└── package.json
+├── README.md
+└── ...
 ```
+
+*The structure above is a high-level overview; consult the repository for the exact current directory and file names.*
 
 ---
 
-## 🚀 Installation & Setup
+## ⚙️ Local Development Setup
 
 ### Prerequisites
 
-Install the following tools before starting:
+Install the following tools:
 
-| Tool | Requirement |
-|---|---|
-| Python | 3.12 |
-| Node.js | 22.12 or newer |
-| npm | Compatible with installed Node.js |
-| Git | Latest stable version |
-| Docker | Optional |
-| Docker Compose | Optional |
+- Python 3.12
+- Node.js and npm
+- Git
+- SQLite or PostgreSQL
+- Docker (optional)
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/suvinbrettleeroy/GovAI-Nexus.git
-
 cd GovAI-Nexus
 ```
 
-### 2. Configure the Backend
-
-Create a Python virtual environment:
+### 2. Backend Setup
 
 ```bash
-python -m venv .venv
+cd backend
+
+python -m venv venv
 ```
 
-Activate it:
+Activate the environment:
 
-**Windows PowerShell**
-
-```powershell
-.\.venv\Scripts\Activate.ps1
+**Windows**
+```bash
+venv\Scripts\activate
 ```
 
-**macOS / Linux**
+**Linux / macOS**
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
 
 ```bash
-source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-Install backend dependencies:
+Configure the backend environment variables using the project's environment template and documentation.
+
+Start the backend:
 
 ```bash
-python -m pip install -r backend/requirements.txt
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8080
 ```
 
-### 3. Configure Environment Variables
-
-Copy the backend environment example to a root-level `.env` file.
-
-```powershell
-# Windows PowerShell
-Copy-Item backend/.env.example .env
-```
-
-Configure the required values for your environment.
-
-Never commit `.env` files or real credentials.
-
-### 4. Run Database Migrations
-
-```bash
-alembic -c backend/alembic.ini upgrade head
-```
-
-### 5. Start the Backend
-
-```bash
-python -m uvicorn backend.app.main:app --host 0.0.0.0 --port 8080 --reload
-```
-
-Backend:
+Backend development address:
 
 ```text
 http://localhost:8080
 ```
 
-Health check:
+### 3. Frontend Setup
 
-```text
-http://localhost:8080/health
-```
-
-API documentation:
-
-```text
-http://localhost:8080/api/v1/docs
-```
-
-### 6. Start the Frontend
-
-Open another terminal in the repository root.
+Open another terminal:
 
 ```bash
+cd frontend
 npm install
+npm run dev -- --host 0.0.0.0 --port 4000
 ```
 
-Start the web application:
-
-```bash
-npm run dev:ui
-```
-
-Frontend:
+Frontend development address:
 
 ```text
 http://localhost:4000
 ```
 
-During local development, Vite proxies `/api` requests to the backend on port `8080`.
+### 4. API Documentation
 
-### 7. Start the Mobile Application
+When the FastAPI server is running, access:
 
-```bash
-cd mobile
-
-npm install
-
-npx expo start
+```text
+http://localhost:8080/docs
 ```
-
-Configure the API base URL in `mobile/app.json` to point to a backend address accessible from your simulator or device.
 
 ---
 
-## 🔐 Environment Configuration
+## 🔐 Security and Privacy
 
-The backend reads environment variables and a root-level `.env` file.
+Security is an important part of the platform architecture.
 
-| Variable | Description |
+- JWT-based authentication using HS256.
+- Role-based access control.
+- Department and jurisdiction access restrictions.
+- Password and session security.
+- Input validation using Pydantic.
+- API-level authorization.
+- Audit logging.
+- Environment-based configuration.
+- Sensitive credentials stored outside source code.
+- Privacy-conscious handling of citizen information.
+
+**Important:** This project has not been represented as formally audited or certified under the DPDP Act. Production use would require independent security, privacy, legal, and compliance assessments.
+
+---
+
+## 📊 Project Implementation Notes
+
+The following are repository figures and implementation qualifications previously documented for the project. They should not be interpreted as independent production-readiness certification.
+
+| Area | Reported information |
 |---|---|
-| `SECRET_KEY` | Required outside development; signs and verifies authentication tokens. |
-| `ENVIRONMENT` | Application environment, such as `development` or `production`. |
-| `DATABASE_URL` | Optional database connection URL. SQLite is used for development when omitted. |
-| `GEMINI_API_KEY` | Google Gemini API key. |
-| `OPENAI_API_KEY` | Optional provider key for features configured to use OpenAI. |
-| `CORS_ORIGINS` | Allowed browser origins. |
-| `UPLOAD_DIR` | Upload storage path. |
-| `MAX_UPLOAD_SIZE_BYTES` | Maximum upload size; defaults to 5 MB. |
+| Backend | 74 database models/tables reported |
+| API | 182+ REST routes reported |
+| Tests | 366 test functions defined; passing count requires a fresh test run |
+| Mobile | 11 screen files reported |
+| Authentication | JWT HS256 |
+| Frontend port | 4000 |
+| Backend port | 8080 |
+| Forecasting | Heuristic-based implementation; no verified trained XGBoost model load |
+| Fraud intelligence | Rule-based checks and heuristics |
+| RAG evaluation | Previously reported 94% on 3 built-in synthetic samples; not an external benchmark |
+| DigiLocker | Configuration references exist; complete OAuth integration is not established |
+| Voice | Backend dependencies/stubs exist; complete mobile voice functionality is not established |
+| TNSDC | Deployment configuration only; not represented as deployed |
 
-### Example Development Configuration
-
-```env
-ENVIRONMENT=development
-SECRET_KEY=<generate-a-unique-secret>
-GEMINI_API_KEY=<your-gemini-api-key>
-CORS_ORIGINS=["http://localhost:4000"]
-UPLOAD_DIR=backend/data/uploads
-```
-
-For PostgreSQL deployment, configure `DATABASE_URL` with the connection URL supplied by your database provider.
-
-**Security reminder:** Never expose API keys, database credentials, private keys, or passwords in source code or public repositories.
+For current implementation status, inspect the source code, environment configuration, and test output.
 
 ---
 
-## 🧪 Testing & Quality Checks
+## 🚀 Deployment
 
-### Backend Tests
+### Frontend — Vercel
 
-Run from the repository root with the Python environment activated:
+Live deployment:
 
-```bash
-python -m pytest backend/tests -v
-```
+**https://govai-nexus-seven.vercel.app/**
 
-### Frontend Linting
+The frontend is hosted on Vercel.
 
-```bash
-npm run lint
-```
+### Backend — FastAPI
 
-### Frontend Production Build
+The backend is designed to run as a Python FastAPI service. A Render deployment guide/configuration has been prepared.
 
-```bash
-npm run build
-```
+Before production deployment:
 
-Review test results and build output before deployment.
+1. Configure a production PostgreSQL database.
+2. Configure secure environment variables.
+3. Set a strong, unique production secret key.
+4. Configure frontend-to-backend API URLs and CORS.
+5. Apply database migrations.
+6. Verify authentication and authorization.
+7. Validate file uploads and document processing.
+8. Run backend and frontend tests.
+9. Verify all external integrations and AI credentials.
+10. Configure logging, monitoring, backups, and recovery.
 
----
-
-## ☁️ Deployment
-
-### Render — Backend Deployment
-
-Create a Python 3 Web Service using the repository root as its root directory.
-
-**Build Command**
-
-```bash
-pip install -r backend/requirements.txt
-```
-
-**Start Command**
-
-```bash
-uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
-```
-
-Configure the following environment variables in Render:
-
-- `SECRET_KEY`
-- `ENVIRONMENT=production`
-- `DATABASE_URL`
-- Required AI provider keys
-- `CORS_ORIGINS`
-
-Use persistent or external storage if uploaded files must survive service restarts. Render service filesystems are otherwise ephemeral.
-
-> [!WARNING]
-> The frontend API client currently uses the same-origin `/api/v1` path. A separately deployed frontend requires a reverse proxy or API-base configuration that routes requests to the backend.
-
-### Docker Compose
-
-Configure required environment variables before starting the services.
-
-Start database and Redis:
-
-```bash
-docker compose up -d db redis
-```
-
-Run migrations:
-
-```bash
-docker compose run --rm api alembic -c backend/alembic.ini upgrade head
-```
-
-Start the platform:
-
-```bash
-docker compose up --build -d
-```
-
-The Compose configuration includes:
-
-- API backend
-- Frontend
-- Nginx reverse proxy
-- PostgreSQL
-- Redis
+**Deployment note:** A live frontend URL does not by itself establish that every backend API, database, AI integration, or mobile feature is connected and operational.
 
 ---
 
-## 🔒 Security & Privacy
+## 🔮 Future Enhancements
 
-Security and privacy are important considerations in the design of GovAI Nexus.
+Potential future improvements include:
 
-- Use unique production secrets.
-- Store credentials in deployment-provider secret management.
-- Never commit `.env` files or API keys.
-- Do not store real citizen information.
-- Do not use real citizen documents in demonstrations.
-- Review access controls and environment configuration before deployment.
-
-> This project has not undergone a formal security or compliance audit.
-
----
-
-## 📈 Project Scope & Implementation Status
-
-GovAI Nexus is an evolving academic and portfolio project.
-
-Its purpose is to demonstrate the integration of:
-
-- Full-stack application development.
-- Digital service workflows.
-- Role-oriented portals.
-- AI-assisted information retrieval.
-- Document-related workflows.
-- Analytics and administrative monitoring.
-- Cross-platform mobile development.
-
-Some modules are prototypes, stubs, or heuristic implementations. Their actual capabilities should be assessed through the source code and tests rather than inferred from the feature descriptions.
+- Complete production PostgreSQL and pgvector integration.
+- Stronger AI evaluation and monitoring.
+- Expanded Tamil-language capabilities.
+- Complete mobile notification and voice workflows.
+- Verified external government-service integrations.
+- Improved observability and operational dashboards.
+- Independent security and privacy audits.
+- Production-grade deployment and disaster recovery.
 
 ---
 
-## 👨‍💻 Contributor
+## 👨‍💻 Developer
 
-<p align="center">
-  <a href="https://github.com/suvinbrettleeroy">
-    <img src="https://avatars.githubusercontent.com/u/226311077?v=4" width="110" alt="Suvin Brettlee Roy B"/>
-  </a>
-</p>
+**Suvin Brettlee Roy B.**
 
-<h3 align="center">Suvin Brettlee Roy B</h3>
+B.Tech — Computer Science and Engineering  
+Artificial Intelligence & Data Science
 
-<p align="center">
-  <a href="https://github.com/suvinbrettleeroy">@suvinbrettleeroy</a>
+**Areas of Interest**
+- Artificial Intelligence and Machine Learning
+- Generative AI and LLM Applications
+- Retrieval-Augmented Generation
+- Agentic AI and Automation
+- Full-Stack Development
+- Data Science and Analytics
+
+<p>
+  <a href="https://github.com/suvinbrettleeroy">GitHub</a>
 </p>
 
 ---
 
 ## 📄 License
 
-No license file is currently included in this repository. Reuse and redistribution terms have not been specified.
+No license has been added to this repository yet. All rights are reserved by the repository owner unless a license is added.
 
 ---
 
 <p align="center">
-  <strong>GovAI Nexus</strong>
-  <br/>
-  Exploring the Future of AI-Assisted Digital Governance.
-  <br/><br/>
-  <sub>Built as an independent academic and portfolio project.</sub>
+  <strong>GovAI Nexus</strong><br/>
+  Smarter Government. Faster Services. Transparent Governance.
+</p>
+
+<p align="center">
+  <a href="https://govai-nexus-seven.vercel.app/">Visit Live Website</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/suvinbrettleeroy/GovAI-Nexus">Explore GitHub Repository</a>
 </p>
